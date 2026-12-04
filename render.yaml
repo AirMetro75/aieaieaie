@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aieaieaie
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
